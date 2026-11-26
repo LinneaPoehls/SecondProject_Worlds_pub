@@ -1,2 +1,40 @@
-# SecondProject_Worlds_pub
+# 🌿 Second Project: Worlds – 3rd-Person Cozy Exploration Game
 
+![Gameplay Screenshot](Media/screenshot.png)
+*(Tipp: Ersetze das mit einem schönen Screenshot aus deinem Spiel)*
+
+## 🌿 Description
+Explore the world and collect all the glowing orbs.
+
+
+## 🎮 About This Project
+A small, 3rd-person cozy exploration prototype built in **Unreal Engine 5** using **C++**. I created this as a personal passion and learning project to dive deeper into open world game archetecture, creating a world (I'm not an artist or designer) and simple menus.
+
+* **Engine:** Unreal Engine 5.6
+* **Language:** C++, Blueprint
+* **Playtime:** ~5–10 minutes
+
+
+## 🛠️ What I Built & Learned  todo??
+* **Open World Environments:** Created a world with level streaming, automatic landscape material, PCG vegetation and water. Learned about lighting, fog and post process volume.
+* **Collectables:** Implemented a collectable system.
+* **Menu:** Built simple menus and triggers for starting, pausing, restarting and quitting the game.
+* **Log-Based Debugging:** Used custom `UE_LOG` outputs throughout the C++ code to track down state bugs, collision issues, and null-pointer crashes during playtesting.
+
+
+## ✅ Final Playtest Checklist TODO
+Before uploading this repository, I ran a quick manual playtest pass to ensure everything works smoothly:
+* [x] Player movement and jumping work without getting stuck in level geometry.
+* [x] Interactive triggers fire reliably and reset properly.
+* [x] UI prompts appear and disappear cleanly without overlapping.
+* [x] No fatal errors or warnings in the Unreal Output Log during a full playthrough.
+
+
+## 📂 What's Inside This Repo
+* `/Source` – The C++ source files (`.h` and `.cpp`) I wrote for this prototype.
+* `/Config` – Project, engine, and input configuration files.
+* `/Media` – Screenshots of the prototype.
+* *(Note: Heavy asset folders like `/Content`, `/Binaries`, and `/Intermediate` are excluded via `.gitignore` to keep the repo clean and lightweight.)*
+
+## 📂 Free Assets Used   TODO
+* 
