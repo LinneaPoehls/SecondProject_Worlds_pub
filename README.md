@@ -21,12 +21,13 @@ A small, 3rd-person cozy exploration prototype built in **Unreal Engine 5** usin
 * **Game Flow & UI:** Created core game-loop menus and triggers for starting, pausing, restarting, and quitting the game.
 * **Debugging & State Validation:** Used temporary custom `UE_LOG` outputs across C++ classes to troubleshoot level-streaming states, trigger overlaps, and null-pointer exceptions during playtesting.
 
-## ✅ Final Playtest Checklist TODO
-Before uploading this repository, I ran a quick manual playtest pass to ensure everything works smoothly:
-* [x] Player movement and jumping work without getting stuck in level geometry.
-* [x] Interactive triggers fire reliably and reset properly.
-* [x] UI prompts appear and disappear cleanly without overlapping.
-* [x] No fatal errors or warnings in the Unreal Output Log during a full playthrough.
+## ✅ Final Playtest Checklist
+Before uploading this repository, I ran a manual playtest pass focusing on world transitions and game-loop stability:
+* [x] Level streaming volumes load and unload seamlessly as the player traverses boundaries without visible terrain gaps or falling through the floor.
+* [x] PCG vegetation and water bodies render properly with accurate collision boundaries across streamed zones.
+* [x] Collectables register accurately upon pickup, update UI counters, and cannot be collected twice.
+* [x] Game-loop menus (Start, Pause, Restart, Quit) transition cleanly, properly resetting game states and input modes on restart.
+* [x] Zero fatal errors or streaming warnings in the Unreal Output Log during a full exploration run.
 
 
 ## 📂 What's Inside This Repo
