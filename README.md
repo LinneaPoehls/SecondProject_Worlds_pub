@@ -19,7 +19,7 @@ A small, 3rd-person cozy exploration prototype built in **Unreal Engine 5** usin
 * **Open World Environments:** Created a world with level streaming, automatic landscape material, PCG vegetation and water. Learned about lighting, fog and post process volume.
 * **Collectables:** Implemented a collectable system.
 * **Menu:** Built simple menus and triggers for starting, pausing, restarting and quitting the game.
-* **Log-Based Debugging:** Used custom `UE_LOG` outputs throughout the C++ code to track down state bugs, collision issues, and null-pointer crashes during playtesting.
+* **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to track down e.g state bugs, trigger issues, and null-pointer crashes during playtesting.
 
 
 ## ✅ Final Playtest Checklist TODO
@@ -36,5 +36,13 @@ Before uploading this repository, I ran a quick manual playtest pass to ensure e
 * `/Media` – Screenshots of the prototype.
 * *(Note: Heavy asset folders like `/Content`, `/Binaries`, and `/Intermediate` are excluded via `.gitignore` to keep the repo clean and lightweight.)*
 
-## 📂 Free Assets Used   TODO
-* 
+## 📂 Free Assets Used
+* Different Megascans by Quixel Megascans
+* "StampIT! Collection - FREE Examples" by Rowlan
+* "Landscape Material | MW Landscape Auto Material" by MAWI United
+* "Paragon: Yin" by Epic Games ???
+* "Korean Traditional Pattern Effect" by kcisa
+* "FREE Fantasy Music Pack" by Fictium Sound Design
+* "Interface & Item Sounds Pack" by Daydream Sound
+* "Small Sound Kit" by Sound Works 12
+  
