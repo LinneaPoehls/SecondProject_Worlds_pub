@@ -15,12 +15,11 @@ A small, 3rd-person cozy exploration prototype built in **Unreal Engine 5** usin
 * **Playtime:** ~5–10 minutes
 
 
-## 🛠️ What I Built & Learned  todo??
-* **Open World Environments:** Created a world with level streaming, automatic landscape material, PCG vegetation and water. Learned about lighting, fog and post process volume.
-* **Collectables:** Implemented a collectable system.
-* **Menu:** Built simple menus and triggers for starting, pausing, restarting and quitting the game.
-* **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to track down e.g state bugs, trigger issues, and null-pointer crashes during playtesting.
-
+## 🛠️ What I Built & Learned
+* **Open-World Environment & Optimization:** Built a large-scale level utilizing Level Streaming, auto-landscape materials, PCG (Procedural Content Generation) vegetation, and water systems, alongside lighting, fog, and Post Process Volumes.
+* **Collectable System:** Designed and implemented an interactive item collection framework in C++.
+* **Game Flow & UI:** Created core game-loop menus and triggers for starting, pausing, restarting, and quitting the game.
+* **Debugging & State Validation:** Used temporary custom `UE_LOG` outputs across C++ classes to troubleshoot level-streaming states, trigger overlaps, and null-pointer exceptions during playtesting.
 
 ## ✅ Final Playtest Checklist TODO
 Before uploading this repository, I ran a quick manual playtest pass to ensure everything works smoothly:
