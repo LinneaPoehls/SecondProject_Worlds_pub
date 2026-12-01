@@ -28,7 +28,7 @@ void ASecondProject_WorldsGameMode::BeginPlay()
 
 void ASecondProject_WorldsGameMode::HandleGameStart()
 {
-	CollectableTotal =1;
+	CollectableTotal =30;
 	CollectableCount = 0;
 
 	//TODO: count the collectables?????
