@@ -1,7 +1,6 @@
 # 🌳 Second Project: Worlds – 3rd-Person Cozy Exploration Game
 
-![Gameplay Screenshot](Media/screenshot.png)
-*(Tipp: Ersetze das mit einem schönen Screenshot aus deinem Spiel)*
+![Gameplay Screenshot](Media/Forest.png)
 
 ## 🌿 Description
 Explore the world and collect all the glowing orbs.
